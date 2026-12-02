@@ -13,6 +13,14 @@ img[data-full-img] {
   max-width: 90vw;
   max-height: 90vh;
 }
+#lightbox[open] {
+  animation: zoom 600ms;
+}
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
 
 #lightbox img {
   display: block;
